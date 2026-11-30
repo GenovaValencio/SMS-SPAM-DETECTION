@@ -9,6 +9,7 @@ UCI SMS Spam Collection (`data/SMSSpamCollection`), dua kelas:
 
 - `ham` = pesan biasa
 - `spam` = pesan spam
+- `promosi` = pesan promosi
 
 Split stratified 70:15:15 dengan `random_state = 42`. Vocabulary dibangun hanya dari data latih (maksimum 10.000 token). Ketidakseimbangan kelas ditangani dengan `pos_weight` pada loss training. Validation dan test tetap pada distribusi asli.
 
