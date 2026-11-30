@@ -1,0 +1,61 @@
+{
+  "dataset": "dataset_sms_spam_v1.csv",
+  "selected_learning_rate": 0.003,
+  "selection_criterion": "highest validation macro F1",
+  "best_epoch": 4,
+  "stopping_epoch": 8,
+  "test_loss": 0.23771428068478903,
+  "accuracy": 0.9011627906976745,
+  "macro_precision": 0.8800674196655285,
+  "macro_recall": 0.8984237726098191,
+  "macro_f1": 0.885901907525156,
+  "per_class": {
+    "ham": {
+      "precision": 0.9753086419753086,
+      "recall": 0.9186046511627907,
+      "f1": 0.9461077844311377,
+      "support": 86
+    },
+    "spam": {
+      "precision": 0.9148936170212766,
+      "recall": 0.86,
+      "f1": 0.8865979381443299,
+      "support": 50
+    },
+    "promosi": {
+      "precision": 0.75,
+      "recall": 0.9166666666666666,
+      "f1": 0.825,
+      "support": 36
+    }
+  },
+  "confusion_matrix": [
+    [
+      79,
+      2,
+      5
+    ],
+    [
+      1,
+      43,
+      6
+    ],
+    [
+      1,
+      2,
+      33
+    ]
+  ],
+  "dataset_size": 1143,
+  "class_distribution": {
+    "ham": 569,
+    "spam": 335,
+    "promosi": 239
+  },
+  "split": {
+    "train": 800,
+    "validation": 171,
+    "test": 172
+  },
+  "device": "cpu"
+}

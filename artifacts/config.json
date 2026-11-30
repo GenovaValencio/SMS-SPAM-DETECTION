@@ -1,0 +1,21 @@
+{
+  "vocab_size": 4068,
+  "embedding_dim": 128,
+  "hidden_size": 64,
+  "dropout": 0.3,
+  "max_len": 100,
+  "pad_token": "<PAD>",
+  "unk_token": "<UNK>",
+  "num_classes": 3,
+  "label_names": [
+    "ham",
+    "spam",
+    "promosi"
+  ],
+  "label_mapping": {
+    "0": "ham",
+    "1": "spam",
+    "2": "promosi"
+  },
+  "selected_learning_rate": 0.003
+}
