@@ -41,6 +41,32 @@ python train.py
 streamlit run app.py
 ```
 
+## Deploy ke Streamlit Community Cloud
+
+1. Pastikan `artifacts/config.json`, `artifacts/vocab.json`, dan
+   `artifacts/bilstm_model.pt` tersedia. Ketiganya diperlukan aplikasi dan
+   sudah diizinkan untuk masuk ke Git; artefak training lainnya tetap diabaikan.
+2. Push proyek ke repository GitHub.
+3. Buka [share.streamlit.io](https://share.streamlit.io/), masuk dengan GitHub,
+   lalu pilih **Create app**.
+4. Pilih repository dan branch, isi **Main file path** dengan `app.py`, lalu
+   deploy.
+5. Setelah deploy selesai, bagikan URL aplikasi Streamlit yang diberikan.
+
+Jika repository GitHub belum disambungkan ke folder lokal:
+
+```powershell
+git add .
+git commit -m "Prepare SMS classifier for Streamlit deployment"
+git branch -M main
+git remote add origin https://github.com/<username>/<repository>.git
+git push -u origin main
+```
+
+Ganti `<username>` dan `<repository>` dengan repository GitHub Anda. Repository
+harus dapat diakses Streamlit Community Cloud. Jangan unggah data atau artefak
+yang bersifat privat.
+
 ## Artefak
 
 `python train.py` menulis ke `artifacts/`:

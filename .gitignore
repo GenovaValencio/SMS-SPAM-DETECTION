@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/config.json
+!artifacts/vocab.json
+!artifacts/bilstm_model.pt
